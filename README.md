@@ -241,15 +241,15 @@ const result = sync({
 
 | Rank | Library                       | Average latency [ms] | Difference percentage (comparing&nbsp;to&nbsp;best&nbsp;average&nbsp;latency) |
 | ---- | ----------------------------- | -------------------- | ----------------------------------------------------------------------------- |
-| 1    | @frsource/frs-replace (sync)  | 0.30 ± 1.22%         | +0.00%                                                                        |
-| 2    | replace-in-file (sync)        | 0.39 ± 2.78%         | +29.39%                                                                       |
-| 3    | @frsource/frs-replace (async) | 1.18 ± 1.66%         | +294.73%                                                                      |
-| 4    | replace-in-file (async)       | 1.62 ± 1.97%         | +438.94%                                                                      |
+| 1    | @frsource/frs-replace (sync)  | 0.13 ± 1.67%         | +0.00%                                                                        |
+| 2    | replace-in-file (sync)        | 0.18 ± 2.71%         | +38.11%                                                                       |
+| 3    | @frsource/frs-replace (async) | 0.75 ± 1.78%         | +463.66%                                                                      |
+| 4    | replace-in-file (async)       | 0.94 ± 2.43%         | +612.78%                                                                      |
 
 ### input & replacement as strings
 
 | Rank | Library                       | Average latency [ms] | Difference percentage (comparing&nbsp;to&nbsp;best&nbsp;average&nbsp;latency) |
 | ---- | ----------------------------- | -------------------- | ----------------------------------------------------------------------------- |
-| 1    | @frsource/frs-replace (sync)  | 0.00 ± 0.78%         | +0.00%                                                                        |
-| 2    | replaceString                 | 0.00 ± 0.51%         | +16.31%                                                                       |
-| 3    | @frsource/frs-replace (async) | 0.00 ± 0.63%         | +30.11%                                                                       |
+| 1    | @frsource/frs-replace (sync)  | 0.00 ± 0.74%         | +0.00%                                                                        |
+| 2    | replaceString                 | 0.00 ± 0.50%         | +25.29%                                                                       |
+| 3    | @frsource/frs-replace (async) | 0.00 ± 0.68%         | +35.01%                                                                       |
