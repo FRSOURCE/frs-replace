@@ -1,3 +1,10 @@
+## [5.1.169](https://github.com/FRSOURCE/frs-replace/compare/v5.1.168...v5.1.169) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update dependency yargs to v18.2.1 ([#442](https://github.com/FRSOURCE/frs-replace/issues/442)) ([7cf4dba](https://github.com/FRSOURCE/frs-replace/commit/7cf4dbad195d5345a375255094bcc57c7cbc36fe))
+
 ## [5.1.168](https://github.com/FRSOURCE/frs-replace/compare/v5.1.167...v5.1.168) (2026-12-21)
 
 ## [5.1.167](https://github.com/FRSOURCE/frs-replace/compare/v5.1.166...v5.1.167) (2026-12-15)
