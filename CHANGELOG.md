@@ -1,3 +1,5 @@
+## [5.1.171](https://github.com/FRSOURCE/frs-replace/compare/v5.1.170...v5.1.171) (2026-12-28)
+
 ## [5.1.170](https://github.com/FRSOURCE/frs-replace/compare/v5.1.169...v5.1.170) (2026-12-28)
 
 ## [5.1.169](https://github.com/FRSOURCE/frs-replace/compare/v5.1.168...v5.1.169) (2026-12-21)
